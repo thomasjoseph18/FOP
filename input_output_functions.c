@@ -5,6 +5,6 @@ int main(){
     scanf("%d %d",&a,&b,&c);
     printf("\na=%d",a);
     printf("\nb=%d",b);
-    printf("\nc=%d",a);
+    printf("\nc=%d",c);
     return 0;
 }
